@@ -58,7 +58,7 @@ Si estas extensiones te resultan útiles, considera apoyar el desarrollo:
 Increment es una extensión de Inkscape que incrementa, disminuye o cuenta números y letras en el texto seleccionado.
 
 <p align="center">
-  <img src="imagenes/captura_increment.jpg" alt="Captura de la extensión Increment" width="800">
+  <img src="imagenes/captura_increment_2.jpg" alt="Captura de la extensión Increment" width="800">
 </p>
 
 - **Qué hace:**

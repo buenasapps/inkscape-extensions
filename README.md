@@ -57,7 +57,7 @@ If these extensions are useful to you, consider supporting development:
 Increment is an Inkscape extension that increments, decrements or counts numbers and letters in selected text.
 
 <p align="center">
-  <img src="imagenes/captura_increment.jpg" alt="Increment extension screenshot" width="800">
+  <img src="imagenes/captura_increment_2.jpg" alt="Increment extension screenshot" width="800">
 </p>
 
 - **What it does:**
