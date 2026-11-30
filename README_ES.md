@@ -44,6 +44,7 @@ Si estas extensiones te resultan útiles, considera apoyar el desarrollo:
 
 <!-- Añade los nuevos elementos arriba. Mantén las entradas breves: fecha, qué cambió y qué extensión. -->
 
+- **2026-11-30** — Se añadió la extensión: **[Increment](#increment)**.
 - **2026-11-16** — Se añadió la extensión: **[Revolve 3D](#revolve-3d)**.
 
 ---
@@ -51,6 +52,46 @@ Si estas extensiones te resultan útiles, considera apoyar el desarrollo:
 ## Extensiones
 
 <!-- La extensión más reciente primero. Duplica el bloque "Plantilla de extensión" de la skill del proyecto al añadir una nueva. -->
+
+### Increment
+
+Increment es una extensión de Inkscape que incrementa, disminuye o cuenta números y letras en el texto seleccionado.
+
+<p align="center">
+  <img src="imagenes/captura_increment.jpg" alt="Captura de la extensión Increment" width="800">
+</p>
+
+- **Qué hace:**
+  - Incrementa o disminuye con cualquier paso entero: `9` → `10`, `-1.5` → `-0.5`.
+  - Cuenta a partir de un número o de letras: `001`, `002`, `003` o `y`, `z`, `aa`.
+  - Tres modos: Números, Letras y Patrón (solo números después de un texto como `$`).
+  - Opción de valores sueltos: limita Números y Letras a textos formados por un único número o palabra.
+  - Formatos numéricos: decimal con `.` o `,`, separadores de miles opcionales y ceros iniciales conservados.
+  - Letras: `z` → `aa`; letra por letra (`az` → `baa`) o palabra completa (`az` → `ba`).
+  - Reemplazo de cualquier texto por una secuencia al contar (modo Números).
+  - Selección segura: solo cambia el texto seleccionado y nada se procesa dos veces.
+  - Interfaz y mensajes en inglés y español.
+- **Estado:** Publicada
+- **Tutorial:** [tutorial_increment.md](tutorial_increment.md) _(tutorial pendiente de añadir)_
+
+**Inicio rápido**
+1. Abre la carpeta de la extensión en este repositorio: [`increment`](increment/).
+2. Descarga el archivo ZIP que hay dentro: [`increment.zip`](increment/increment.zip).
+3. Descomprime los archivos en la carpeta de extensiones de Inkscape: puedes extraer los archivos sueltos o, **recomendado**, dejarlos como una subcarpeta dentro de esa ruta.
+4. Reinicia Inkscape.
+5. Busca la extensión en el menú y ejecútala sobre tu selección.
+
+**Apoya mi trabajo**
+
+- **PayPal:** [Donar vía PayPal](https://paypal.me/myfinancialfreedom)
+- **Liberapay:** <a href="https://liberapay.com/BuenasApps/donate"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a>
+- **BTC Lightning:** `lnurl1dp68gurn8ghj7ampd3kx2ar0veekzar0wd5xjtnrdakj7tnhv4kxctttdehhwm30d3h82unvwqhkwmr4d4cxz6tjxvcq4f3h98`
+- **BTC:** `bc1q6l6p35ghnrl5lennypu87mt7fuvvpayr9h4h0y`
+
+> **¿Tienes una idea para una extensión?**  
+> Ayúdame a crear más extensiones: [abre un issue](../../issues/new) con tu propuesta y, si este proyecto te resulta útil, considera dejar una donación para apoyarlo.
+
+---
 
 ### Revolve 3D
 
@@ -78,22 +119,11 @@ Crea formas con apariencia 3D por revolución a partir de trazados en Inkscape.
 - **BTC Lightning:** `lnurl1dp68gurn8ghj7ampd3kx2ar0veekzar0wd5xjtnrdakj7tnhv4kxctttdehhwm30d3h82unvwqhkwmr4d4cxz6tjxvcq4f3h98`
 - **BTC:** `bc1q6l6p35ghnrl5lennypu87mt7fuvvpayr9h4h0y`
 
-> **¿Tienes una idea para una extensión?**  
-> Ayúdame a crear más extensiones: [abre un issue](../../issues/new) con tu propuesta y, si este proyecto te resulta útil, considera dejar una donación para apoyarlo.
-
 ---
 
 ### En desarrollo
 
-Vista previa breve de lo que viene.
-
-#### Increment (en desarrollo)
-
-<p align="center">
-  <img src="imagenes/captura_increment.jpg" alt="Captura de la extensión Increment (en desarrollo)" width="420">
-</p>
-
-_Una extensión para incrementar números (y letras) de forma masiva._
+Aquí aparecerán vistas previas breves cuando estén disponibles.
 
 ---
 
