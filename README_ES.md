@@ -72,7 +72,7 @@ Increment es una extensión de Inkscape que incrementa, disminuye o cuenta núme
   - Selección segura: solo cambia el texto seleccionado y nada se procesa dos veces.
   - Interfaz y mensajes en inglés y español.
 - **Estado:** Publicada
-- **Tutorial:** [tutorial_increment.md](tutorial_increment.md) _(tutorial pendiente de añadir)_
+- **Tutorial:** [increment/tutorial_ES.md](increment/tutorial_ES.md)
 
 **Inicio rápido**
 1. Abre la carpeta de la extensión en este repositorio: [`increment`](increment/).
@@ -103,7 +103,7 @@ Crea formas con apariencia 3D por revolución a partir de trazados en Inkscape.
 
 - **Qué hace:** Genera una apariencia 3D tipo revolución/torneado a partir de la geometría seleccionada.
 - **Estado:** Publicada
-- **Tutorial:** [tutorial_revolve-3d.md](tutorial_revolve-3d.md) _(tutorial pendiente de añadir)_
+- **Tutorial:** [revolve3d/tutorial_ES.md](revolve3d/tutorial_ES.md)
 
 **Inicio rápido**
 1. Abre la carpeta de la extensión en este repositorio: [`revolve3d`](revolve3d/).

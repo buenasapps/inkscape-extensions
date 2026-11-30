@@ -71,7 +71,7 @@ Increment is an Inkscape extension that increments, decrements or counts numbers
   - Safe selection handling: only the selected text changes, and nothing is processed twice.
   - English and Spanish interface and messages.
 - **Status:** Published
-- **Tutorial:** [tutorial_increment.md](tutorial_increment.md) _(tutorial to be added)_
+- **Tutorial:** [increment/tutorial_EN.md](increment/tutorial_EN.md)
 
 **Quick start**
 1. Open the extension folder in this repository: [`increment`](increment/).
@@ -102,7 +102,7 @@ Create 3D-like revolved shapes from paths in Inkscape.
 
 - **What it does:** Generates a revolved/lathe-style 3D appearance from selected geometry.
 - **Status:** Published
-- **Tutorial:** [tutorial_revolve-3d.md](tutorial_revolve-3d.md) _(tutorial to be added)_
+- **Tutorial:** [revolve3d/tutorial_EN.md](revolve3d/tutorial_EN.md)
 
 **Quick start**
 1. Open the extension folder in this repository: [`revolve3d`](revolve3d/).
