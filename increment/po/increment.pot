@@ -1,0 +1,141 @@
+# Increment - template catalog
+# Copyright (C) 2022 Esteban C.
+# https://github.com/buenasapps/inkscape-extensions
+# License: GPL-2.0-or-later
+msgid ""
+msgstr ""
+"Project-Id-Version: increment 1.0\n"
+"Report-Msgid-Bugs-To: buenasapps@yahoo.com\n"
+"POT-Creation-Date: 2026-11-25 00:00+0000\n"
+"PO-Revision-Date: 2026-11-25 00:00+0000\n"
+"Last-Translator: Esteban C. <buenasapps@yahoo.com>\n"
+"Language-Team: none\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: increment.inx:5
+msgid "Increment"
+msgstr ""
+
+#: increment.inx:8
+msgid "Options"
+msgstr ""
+
+#: increment.inx:9
+msgid "Increment or count selected numbers and letters"
+msgstr ""
+
+#: increment.inx:11
+msgid "Increment by:"
+msgstr ""
+
+#: increment.inx:11
+msgid "Use a negative value to decrement. When counting, this is the step between values."
+msgstr ""
+
+#: increment.inx:12
+msgid "Count instead of incrementing"
+msgstr ""
+
+#: increment.inx:12
+msgid "Replace each match with the next value of a sequence."
+msgstr ""
+
+#: increment.inx:13
+msgid "Count starting from:"
+msgstr ""
+
+#: increment.inx:13
+msgid "A whole number (1, 001, -5) or letters from A to Z (a, B, aa)."
+msgstr ""
+
+#: increment.inx:15
+msgid "Process:"
+msgstr ""
+
+#: increment.inx:16
+msgid "Numbers"
+msgstr ""
+
+#: increment.inx:17
+msgid "Letters"
+msgstr ""
+
+#: increment.inx:18
+msgid "Pattern"
+msgstr ""
+
+#: increment.inx:20
+msgid "Pattern:"
+msgstr ""
+
+#: increment.inx:20
+msgid "Pattern mode only: processes the numbers written right after this text."
+msgstr ""
+
+#: increment.inx:21
+msgid "Decimal character:"
+msgstr ""
+
+#: increment.inx:21
+msgid "The other character is used as the thousands separator."
+msgstr ""
+
+#: increment.inx:26
+msgid "Standalone numbers/words only"
+msgstr ""
+
+#: increment.inx:26
+msgid "Numbers and Letters modes: only change texts made of a single number or word."
+msgstr ""
+
+#: increment.inx:27
+msgid "Add thousands separators"
+msgstr ""
+
+#: increment.inx:27
+msgid "If unchecked, thousands separators are removed from the processed numbers."
+msgstr ""
+
+#: increment.inx:28
+msgid "Replace any text when counting"
+msgstr ""
+
+#: increment.inx:28
+msgid "Numbers mode only, with counting enabled: replaces each piece of text with the next value."
+msgstr ""
+
+#: increment.inx:29
+msgid "Treat each word as one value"
+msgstr ""
+
+#: increment.inx:29
+msgid "Letters mode, when incrementing: az becomes ba instead of baa. Words with accented letters or ñ are left unchanged."
+msgstr ""
+
+#: increment.inx:31
+msgid "Author"
+msgstr ""
+
+#: increment.inx:39
+msgid "Text"
+msgstr ""
+
+#: increment.py:148
+msgid "\"Count starting from\" must be a whole number or letters from A to Z."
+msgstr ""
+
+#: increment.py:199
+msgid "The pattern cannot be empty."
+msgstr ""
+
+#: increment.py:355
+msgid "Please select at least one text object."
+msgstr ""
+
+#: increment.py:374
+msgid "Some letters were left unchanged because nothing comes before \"a\"."
+msgstr ""
+

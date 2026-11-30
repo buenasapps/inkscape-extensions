@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Author: Esteban C., buenasapps@yahoo.com -->
+<!-- https://github.com/buenasapps/inkscape-extensions -->
+<inkscape-extension translationdomain="increment" xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Increment</name>
+  <id>org.inkscape.teb.increment</id>
+  <param name="tab" type="notebook">
+    <page name="options" gui-text="Options">
+      <label appearance="header">Increment or count selected numbers and letters</label>
+      <separator />
+      <param name="increment" type="int" min="-1000000000" max="1000000000" gui-text="Increment by:" gui-description="Use a negative value to decrement. When counting, this is the step between values.">1</param>
+      <param name="counter" type="bool" gui-text="Count instead of incrementing" gui-description="Replace each match with the next value of a sequence.">false</param>
+      <param name="count_from" type="string" indent="1" gui-text="Count starting from:" gui-description="A whole number (1, 001, -5) or letters from A to Z (a, B, aa).">1</param>
+      <separator />
+      <param name="process" type="optiongroup" appearance="radio" gui-text="Process:">
+        <option value="numbers">Numbers</option>
+        <option value="letters">Letters</option>
+        <option value="pattern">Pattern</option>
+      </param>
+      <param name="pattern" type="string" indent="1" max-length="5" gui-text="Pattern:" gui-description="Pattern mode only: processes the numbers written right after this text.">$</param>
+      <param name="decimal" type="optiongroup" appearance="combo" gui-text="Decimal character:" gui-description="The other character is used as the thousands separator.">
+        <option value="." translatable="no">.</option>
+        <option value="," translatable="no">,</option>
+      </param>
+      <separator />
+      <param name="stand_alone" type="bool" gui-text="Standalone numbers/words only" gui-description="Numbers and Letters modes: only change texts made of a single number or word.">true</param>
+      <param name="force_period" type="bool" gui-text="Add thousands separators" gui-description="If unchecked, thousands separators are removed from the processed numbers.">false</param>
+      <param name="replace_text" type="bool" gui-text="Replace any text when counting" gui-description="Numbers mode only, with counting enabled: replaces each piece of text with the next value.">false</param>
+      <param name="whole_word" type="bool" gui-text="Treat each word as one value" gui-description="Letters mode, when incrementing: az becomes ba instead of baa. Words with accented letters or ñ are left unchanged.">false</param>
+    </page>
+    <page name="author" gui-text="Author">
+      <label xml:space="preserve" translatable="no">Esteban C.  ·  2026</label>
+      <label xml:space="preserve" translatable="no">https://github.com/buenasapps/inkscape-extensions</label>
+    </page>
+  </param>
+  <effect>
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="Text"/>
+    </effects-menu>
+  </effect>
+  <script>
+    <command location="inx" interpreter="python">increment.py</command>
+  </script>
+</inkscape-extension>

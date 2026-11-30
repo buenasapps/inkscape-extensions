@@ -1,0 +1,143 @@
+# Increment - es catalog
+# Copyright (C) 2022 Esteban C.
+# https://github.com/buenasapps/inkscape-extensions
+# License: GPL-2.0-or-later
+msgid ""
+msgstr ""
+"Project-Id-Version: increment 1.0\n"
+"Report-Msgid-Bugs-To: buenasapps@yahoo.com\n"
+"POT-Creation-Date: 2026-11-25 00:00+0000\n"
+"PO-Revision-Date: 2026-11-25 00:00+0000\n"
+"Last-Translator: Esteban C. <buenasapps@yahoo.com>\n"
+"Language: es\n"
+"Language-Team: Spanish\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: increment.inx:5
+msgid "Increment"
+msgstr "Incrementar"
+
+#: increment.inx:8
+msgid "Options"
+msgstr "Opciones"
+
+#: increment.inx:9
+msgid "Increment or count selected numbers and letters"
+msgstr "Incrementar o contar los números y letras seleccionados"
+
+#: increment.inx:11
+msgid "Increment by:"
+msgstr "Incrementar en:"
+
+#: increment.inx:11
+msgid "Use a negative value to decrement. When counting, this is the step between values."
+msgstr "Usa un valor negativo para disminuir. Al contar, es el paso entre valores."
+
+#: increment.inx:12
+msgid "Count instead of incrementing"
+msgstr "Contar en lugar de incrementar"
+
+#: increment.inx:12
+msgid "Replace each match with the next value of a sequence."
+msgstr "Reemplaza cada coincidencia por el siguiente valor de una secuencia."
+
+#: increment.inx:13
+msgid "Count starting from:"
+msgstr "Contar a partir de:"
+
+#: increment.inx:13
+msgid "A whole number (1, 001, -5) or letters from A to Z (a, B, aa)."
+msgstr "Un número entero (1, 001, -5) o letras de la A a la Z (a, B, aa)."
+
+#: increment.inx:15
+msgid "Process:"
+msgstr "Procesar:"
+
+#: increment.inx:16
+msgid "Numbers"
+msgstr "Números"
+
+#: increment.inx:17
+msgid "Letters"
+msgstr "Letras"
+
+#: increment.inx:18
+msgid "Pattern"
+msgstr "Patrón"
+
+#: increment.inx:20
+msgid "Pattern:"
+msgstr "Patrón:"
+
+#: increment.inx:20
+msgid "Pattern mode only: processes the numbers written right after this text."
+msgstr "Solo en modo Patrón: procesa los números escritos justo después de este texto."
+
+#: increment.inx:21
+msgid "Decimal character:"
+msgstr "Separador decimal:"
+
+#: increment.inx:21
+msgid "The other character is used as the thousands separator."
+msgstr "El otro carácter se usa como separador de miles."
+
+#: increment.inx:26
+msgid "Standalone numbers/words only"
+msgstr "Solo números/palabras sueltos"
+
+#: increment.inx:26
+msgid "Numbers and Letters modes: only change texts made of a single number or word."
+msgstr "Modos Números y Letras: solo cambia los textos formados por un único número o palabra."
+
+#: increment.inx:27
+msgid "Add thousands separators"
+msgstr "Agregar separadores de miles"
+
+#: increment.inx:27
+msgid "If unchecked, thousands separators are removed from the processed numbers."
+msgstr "Si está desactivado, se quitan los separadores de miles de los números procesados."
+
+#: increment.inx:28
+msgid "Replace any text when counting"
+msgstr "Reemplazar cualquier texto al contar"
+
+#: increment.inx:28
+msgid "Numbers mode only, with counting enabled: replaces each piece of text with the next value."
+msgstr "Solo en modo Números y con el conteo activado: reemplaza cada fragmento de texto por el siguiente valor."
+
+#: increment.inx:29
+msgid "Treat each word as one value"
+msgstr "Tratar cada palabra como un solo valor"
+
+#: increment.inx:29
+msgid "Letters mode, when incrementing: az becomes ba instead of baa. Words with accented letters or ñ are left unchanged."
+msgstr "Modo Letras, al incrementar: az pasa a ba en lugar de baa. Las palabras con letras acentuadas o ñ no se modifican."
+
+#: increment.inx:31
+msgid "Author"
+msgstr "Autor"
+
+#: increment.inx:39
+msgid "Text"
+msgstr "Texto"
+
+#: increment.py:148
+msgid "\"Count starting from\" must be a whole number or letters from A to Z."
+msgstr "«Contar a partir de» debe ser un número entero o letras de la A a la Z."
+
+#: increment.py:199
+msgid "The pattern cannot be empty."
+msgstr "El patrón no puede estar vacío."
+
+#: increment.py:355
+msgid "Please select at least one text object."
+msgstr "Selecciona al menos un objeto de texto."
+
+#: increment.py:374
+msgid "Some letters were left unchanged because nothing comes before \"a\"."
+msgstr "Algunas letras no se modificaron porque no hay nada antes de la «a»."
+
