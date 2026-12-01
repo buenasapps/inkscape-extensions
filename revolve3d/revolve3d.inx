@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- 3D Revolve 1.0 - Copyright (C) 2026 tebicap - GPL-2.0-or-later (see LICENSE) -->
+<!-- 3D Revolve 1.0 - Author: Esteban C., buenasapps@yahoo.com - GPL-2.0-or-later (see LICENSE) -->
+<!-- https://github.com/buenasapps/inkscape-extensions -->
 <inkscape-extension translationdomain="revolve3d" xmlns="http://www.inkscape.org/namespace/inkscape/extension">
-  <name>3D Revolve…</name>
+  <name>3D Revolve</name>
   <id>org.revolve3d.effect</id>
   <param name="tab" type="notebook">
 
@@ -87,6 +88,11 @@
         <param name="seam_width" type="float" min="0" max="5" precision="2" gui-text=""
                gui-description="Stroke width, in px. With 0 no stroke is drawn (thin lines may show between bands). Default: 0.2 px.">0.2</param>
       </hbox>
+    </page>
+
+    <page name="author" gui-text="Author">
+      <label xml:space="preserve" translatable="no">Esteban C.  ·  2026</label>
+      <label xml:space="preserve" translatable="no">https://github.com/buenasapps/inkscape-extensions</label>
     </page>
 
   </param>
